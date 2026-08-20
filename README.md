@@ -1,3 +1,5 @@
+
+
 # Endless-RecyclerView
 >Endless support for RecyclerView
  
@@ -16,8 +18,9 @@
  
 ```java
 RecyclerView recyclerView = ...;
+View loadingView = ...;
 Endless endless = Endless.applyTo(recyclerView,
-                new LoadingView()
+                loadingView
         );
 endless.setLoadMoreListener(new Endless.LoadMoreListener() {
             @Override
@@ -35,4 +38,3 @@ endless.setLoadMoreListener(new Endless.LoadMoreListener() {
 The MIT License (MIT) 
 
 Copyright © 2016 ybq
-
